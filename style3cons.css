@@ -1,0 +1,299 @@
+/*Variables*/
+:root{
+    --baseline: 0.5rem; /*8px*/
+    --padding-general: 2rem; /*32px*/
+    --gap-general: 1rem; /*16px*/
+
+    /*Base*/
+    --step--1: 0.875rem;  /* 14px */
+    --step-0: 1rem;       /* 16px (base) */
+
+    /*Texto*/
+    --step-1: 1.25rem;    /* 20px */
+    --step-2: 1.563rem;   /* 25px */
+
+    /*Títulos*/
+    --step-3: 1.953rem;   /* 31px */
+    --step-4: 2.441rem;   /* 39px */
+    --step-5: 3.052rem;   /* 49px */
+}
+
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background: #fff8f2;
+}
+
+/*GRID*/
+.layout{
+    display: grid;
+    grid-template-columns: repeat(12, 1fr); /*Repite 12 veces esto con respecto a cada fracción*/
+    grid-auto-rows: var(--baseline); /*define las filas del grid*/
+    gap: var(--gap-general);
+    padding: var(--padding-general);
+    min-height: 100vh;
+}
+
+/*HEADER*/
+header{
+    grid-column: span 12;
+    padding: 4rem 2rem;
+}
+
+header h1{
+    font-family: "Luxurious Script", cursive;
+    font-size: var(--step-5);
+    color: #e6468a;
+}
+
+header p{
+    font-family: "Josefin Sans", sans-serif;
+    font-weight: 300;
+    font-size: var(--step-2);
+}
+
+/*HIGIENE*/
+.hig-pers{
+    grid-column: span 12;
+    background: #91c860;
+    padding: 4rem 2rem;
+}
+
+/*a, link, visited, hover*/
+.hig-pers h1{
+    font-size: var(--step-4);
+    margin-bottom: 1rem;
+    font-family: "DM Sans", sans-serif;
+    font-weight: 500;
+}
+
+.hig-pers h1 a{
+    color: black;
+    text-decoration: none;
+    display: inline-block;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.hig-pers h1 a:link{
+    color: black;
+}
+
+.hig-pers h1 a:visited{
+    color: black;
+}
+
+.hig-pers h1 a:hover{
+    color: black;
+    transform: translateY(-5px);
+    text-shadow: 0px 4px 10px rgba(37, 90, 7, 0.692);
+}
+
+.hig-pers p{
+    font-size: var(--step-2);
+    margin-bottom: 1rem;
+    font-family: "Josefin Sans", sans-serif;
+    font-weight: 300;
+}
+
+
+
+/*VIDA ADULTA*/
+.vida-adulta{
+    grid-column: span 12;
+    padding: 4rem 2rem;
+}
+
+/*a, link, visited, hover*/
+.vida-adulta h1{
+    font-size: var(--step-4);
+    margin-bottom: 1rem;
+    font-family: "DM Sans", sans-serif;
+    font-weight: 500;
+}
+
+.vida-adulta h1 a{
+    color: black;
+    text-decoration: none;
+    display: inline-block;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.vida-adulta h1 a:link{
+    color: black;
+}
+
+.vida-adulta h1 a:visited{
+    color: black;
+}
+
+.vida-adulta h1 a:hover{
+    color: black;
+    transform: translateY(-5px);
+    text-shadow: 0px 4px 10px rgba(37, 90, 7, 0.692);
+}
+
+.vida-adulta p{
+    font-size: var(--step-2);
+    margin-bottom: 1rem;
+    font-family: "Josefin Sans", sans-serif;
+    font-weight: 300;
+}
+
+
+
+/*CARRERA PROFESIONAL*/
+.car-prof{
+    grid-column: span 12;
+    background: #91c860;
+    padding: 4rem 2rem;
+}
+
+/*a, link, visited, hover*/
+.car-prof h1{
+    font-size: var(--step-4);
+    margin-bottom: 1rem;
+    font-family: "DM Sans", sans-serif;
+    font-weight: 500;
+}
+
+.car-prof h1 a{
+    color: black;
+    text-decoration: none;
+    display: inline-block;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.car-prof h1 a:link{
+    color: black;
+}
+
+.car-prof h1 a:visited{
+    color: black;
+}
+
+.car-prof h1 a:hover{
+    color: black;
+    transform: translateY(-5px);
+    text-shadow: 0px 4px 10px rgba(37, 90, 7, 0.692);
+}
+
+.car-prof p{
+    font-size: var(--step-2);
+    margin-bottom: 1rem;
+    font-family: "Josefin Sans", sans-serif;
+    font-weight: 300;
+}
+
+
+
+/*BLOG BIG SIS*/
+.blog-bigsis{
+    grid-column: span 12;
+    padding: 4rem 2rem;
+}
+
+/*a, link, visited, hover*/
+.blog-bigsis h1{
+    font-size: var(--step-4);
+    margin-bottom: 1rem;
+    font-family: "DM Sans", sans-serif;
+    font-weight: 500;
+}
+
+.blog-bigsis h1 a{
+    color: black;
+    text-decoration: none;
+    display: inline-block;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.blog-bigsis h1 a:link{
+    color: black;
+}
+
+.blog-bigsis h1 a:visited{
+    color: black;
+}
+
+.blog-bigsis h1:hover{
+    color: black;
+    transform: translateY(-5px);
+    text-shadow: 0px 4px 10px rgba(37, 90, 7, 0.692);
+}
+
+.blog-bigsis p{
+    font-size: var(--step-2);
+    margin-bottom: 3rem;
+    font-family: "Josefin Sans", sans-serif;
+    font-weight: 300;
+}
+
+/*BOTÓN HOME*/
+.boton-home a{
+    color: #fff8f2;
+    text-decoration: none;
+    text-shadow: 5px 7px 10px #447e12b6;
+}
+
+.boton-home a:link{
+    color: #fff8f2;
+    text-shadow: 5px 7px 10px #447e12b6;
+}
+
+.boton-home a:visited{
+    color: #fff8f2;
+    text-shadow: 5px 7px 10px #447e12b6;
+}
+
+.boton-home{
+    position: fixed;
+    right: 3rem;
+    bottom: 3rem;
+    background: #90c860a2;
+    width: 280px;
+    border: 2px solid #6ab12b;
+    border-radius: 5px;
+    box-shadow: 4px 7px 15px #447e12b6;
+}
+
+.boton-home h3{
+    font-family: "DM Sans", sans-serif;
+    font-weight: 700;
+    font-size: var(--step-3);
+    text-align: center;
+}
+
+/*MEDIA QUERIES PARA ADAPTABILIDAD A MÓVIL*/
+
+/*layout*/
+
+@media (max-width: 768px) {
+  .layout {
+    grid-template-columns: 1fr; 
+  }
+
+  header {
+    grid-column: span 1;
+  }
+}
+
+
+/*texto*/
+@media (max-width: 768px) {
+  header h1 {
+    font-size: var(--step-5);
+  }
+
+  .hig-pers, .vida-adulta, .car-prof, .blog-bigsis h1 {
+    font-size: var(--step-3);
+  }
+
+  p {
+    font-size: var(--step-2);
+  }
+}

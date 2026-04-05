@@ -1,0 +1,304 @@
+/*Variables*/
+:root{
+    --baseline: 0.5rem; /*8px*/
+    --padding-general: 2rem; /*32px*/
+    --gap-general: 1rem; /*16px*/
+
+    /*Base*/
+    --step--1: 0.875rem;  /* 14px */
+    --step-0: 1rem;       /* 16px (base) */
+
+    /*Texto*/
+    --step-1: 1.25rem;    /* 20px */
+    --step-2: 1.563rem;   /* 25px */
+
+    /*Títulos*/
+    --step-3: 1.953rem;   /* 31px */
+    --step-4: 2.441rem;   /* 39px */
+    --step-5: 3.052rem;   /* 49px */
+}
+
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background: #fff8f2;
+}
+
+/*GRID*/
+.layout{
+    display: grid;
+    grid-template-columns: repeat(12, 1fr); /*Repite 12 veces esto con respecto a cada fracción*/
+    grid-auto-rows: var(--baseline); /*define las filas del grid*/
+    gap: var(--gap-general);
+    padding: var(--padding-general);
+    min-height: 100vh;
+}
+
+/*HEADER*/
+header{
+    grid-column: span 12;
+    padding: 4rem 2rem;
+}
+
+header h1{
+    font-family: "Luxurious Script", cursive;
+    font-size: var(--step-5);
+    color: #e6468a;
+}
+
+header p{
+    font-family: "Josefin Sans", sans-serif;
+    font-weight: 300;
+    font-size: var(--step-2);
+}
+
+/*CÓMO ENCONTRAR TU ESTILO*/
+.enc-estilo{
+    grid-column: span 12;
+    background: #e953af;
+    padding: 4rem 2rem;
+}
+
+/*a, link, visited, hover*/
+.enc-estilo h1{
+    font-size: var(--step-4);
+    margin-bottom: 1rem;
+    font-family: "DM Sans", sans-serif;
+    font-weight: 500;
+}
+
+.enc-estilo h1 a{
+    color: black;
+    text-decoration: none;
+    display: inline-block;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.enc-estilo h1 a:link{
+    color: black;
+}
+
+.enc-estilo h1 a:visited{
+    color: black;
+}
+
+.enc-estilo h1 a:hover{
+    color: black;
+    transform: translateY(-5px);
+    text-shadow: 0px 4px 10px #a00a66a4;
+}
+
+.enc-estilo p{
+    font-size: var(--step-2);
+    margin-bottom: 1rem;
+    font-family: "Josefin Sans", sans-serif;
+    font-weight: 300;
+}
+
+/*INSPO ESTILO*/
+.inspo-estilo{
+    grid-column: span 12;
+    padding: 4rem 2rem;
+}
+
+/*a, link, visited, hover*/
+.inspo-estilo h1{
+    font-size: var(--step-4);
+    margin-bottom: 1rem;
+    font-family: "DM Sans", sans-serif;
+    font-weight: 500;
+}
+
+.inspo-estilo h1 a{
+    color: black;
+    text-decoration: none;
+    display: inline-block;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.inspo-estilo h1 a:link{
+    color: black;
+}
+
+.inspo-estilo h1 a:visited{
+    color: black;
+}
+
+.inspo-estilo h1 a:hover{
+    color: black;
+    transform: translateY(-5px);
+    text-shadow: 0px 4px 10px #a00a66a4;
+}
+
+.inspo-estilo p{
+    font-size: var(--step-2);
+    margin-bottom: 1rem;
+    font-family: "Josefin Sans", sans-serif;
+    font-weight: 300;
+}
+
+/*MOODBOARDS*/
+.moodboardsA{
+    display: flex;
+    gap: 3rem;
+    margin-top: 3rem;
+    margin-bottom: 3rem;
+}
+
+.moodboardsB{
+    display: flex;
+    gap: 3rem;
+    margin-bottom: 2rem;
+}
+
+.inspo-estilo img{
+    width: 500px;
+    height: auto;
+    align-items: center;
+    justify-content: center;
+    margin-left: 4rem;
+}
+
+/*GUIA CABELLO*/
+.guia-cabello{
+    grid-column: span 12;
+    background: #e953af;
+    padding: 5rem 2rem;
+}
+
+/*a, link, visited, hover*/
+.guia-cabello h1{
+    font-size: var(--step-4);
+    margin-bottom: 1rem;
+    font-family: "DM Sans", sans-serif;
+    font-weight: 500;
+}
+
+.guia-cabello h1 a{
+    color: black;
+    text-decoration: none;
+    display: inline-block;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.guia-cabello h1 a:link{
+    color: black;
+}
+
+.guia-cabello h1 a:visited{
+    color: black;
+}
+
+.guia-cabello h1 a:hover{
+    color: black;
+    transform: translateY(-5px);
+    text-shadow: 0px 4px 10px #a00a66a4;
+}
+
+.guia-cabello p{
+    font-size: var(--step-2);
+    margin-bottom: 1rem;
+    font-family: "Josefin Sans", sans-serif;
+    font-weight: 300;
+}
+
+/*BOTÓN HOME*/
+.boton-home a{
+    color: #fff8f2;
+    text-decoration: none;
+    text-shadow: 5px 7px 10px #a71970ce;
+}
+
+.boton-home a:link{
+    color: #fff8f2;
+    text-shadow: 5px 7px 10px #a71970ce;
+}
+
+.boton-home a:visited{
+    color: #fff8f2;
+    text-shadow: 5px 7px 10px #a71970ce;
+}
+
+.boton-home{
+    position: fixed;
+    right: 3rem;
+    bottom: 3rem;
+    background: #e953b0b0;
+    width: 280px;
+    border: 2px solid #c72187;
+    border-radius: 5px;
+    box-shadow: 4px 7px 15px #a71970ce;
+}
+
+.boton-home h3{
+    font-family: "DM Sans", sans-serif;
+    font-weight: 700;
+    font-size: var(--step-3);
+    text-align: center;
+}
+
+/*MEDIA QUERIES PARA ADAPTABILIDAD A MÓVIL*/
+
+/*layout*/
+
+@media (max-width: 768px) {
+  .layout {
+    grid-template-columns: 1fr; 
+    padding: 1rem;
+  }
+
+  header {
+    grid-column: span 1;
+  }
+}
+
+/*imágenes*/
+@media (max-width: 768px) {
+  .moodboardsA, .moodboardsB{
+    display: block;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: nowrap;
+  }
+
+  .moodboardsA img{
+    flex: 1 1 0;
+    width: 70%;
+    height: auto;
+  }
+
+  .moodboardsB img{
+    flex: 1 1 0;
+    width: 70%;
+    height: auto;
+  }
+}
+
+
+/*texto*/
+@media (max-width: 768px) {
+  header h1 {
+    font-size: var(--step-5);
+  }
+  
+  .enc-estilo, .inspo-estilo, .guia-cabello h1 {
+    font-size: var(--step-3);
+  }
+
+  p {
+    font-size: var(--step-2);
+  }
+}
+
+/*botón home*/
+
+@media (max-width: 768){
+    .boton-home{
+        bottom: 0.2rem;
+    }
+}

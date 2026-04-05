@@ -1,0 +1,298 @@
+/*Variables*/
+:root{
+    --baseline: 0.5rem; /*8px*/
+    --padding-general: 2rem; /*32px*/
+    --gap-general: 1rem; /*16px*/
+
+    /*Base*/
+    --step--1: 0.875rem;  /* 14px */
+    --step-0: 1rem;       /* 16px (base) */
+
+    /*Texto*/
+    --step-1: 1.25rem;    /* 20px */
+    --step-2: 1.563rem;   /* 25px */
+
+    /*Títulos*/
+    --step-3: 1.953rem;   /* 31px */
+    --step-4: 2.441rem;   /* 39px */
+    --step-5: 3.052rem;   /* 49px */
+}
+
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background: #fff8f2;
+}
+
+/*GRID*/
+.layout{
+    display: grid;
+    grid-template-columns: repeat(12, 1fr); /*Repite 12 veces esto con respecto a cada fracción*/
+    grid-auto-rows: var(--baseline); /*define las filas del grid*/
+    gap: var(--gap-general);
+    padding: var(--padding-general);
+    min-height: 100vh;
+}
+
+/*HEADER*/
+header{
+    grid-column: span 12;
+    padding: 4rem 2rem;
+}
+
+header h1{
+    font-family: "Luxurious Script", cursive;
+    font-size: var(--step-5);
+    color: #e6468a;
+}
+
+header p{
+    font-family: "Josefin Sans", sans-serif;
+    font-weight: 300;
+    font-size: var(--step-2);
+}
+
+
+/*PELÍCULAS Y SERIES*/
+.pelis{ /*nombre sección*/
+    grid-column: span 12;
+    background: #e953af;
+    padding: 4rem 2rem;
+}
+
+.pelis h1{
+    font-size: var(--step-3);
+    margin-bottom: 2rem;
+    font-family: "DM Sans", sans-serif;
+    font-weight: 700;
+}
+
+.pelis h2{
+    font-family: "Josefin Sans", sans-serif;
+    font-weight: 500;
+    font-style: italic;
+}
+
+/*div grande*/
+.pelis-posters{
+    display: flex;
+    gap: 2rem;
+    justify-content: center;
+}
+
+.pelis-posters img{
+    width: auto;
+    height: 300px;
+    object-fit: cover;
+}
+
+/*divs individuales*/
+.poster{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+
+/*MAQUILLAJE*/
+.makeup{
+    grid-column: span 12;
+    padding: 4rem 2rem;
+}
+
+.makeup h1{
+    font-size: var(--step-3);
+    margin-bottom: 2rem;
+    font-family: "DM Sans", sans-serif;
+    font-weight: 700;
+}
+
+.makeup h2{
+    font-family: "Josefin Sans", sans-serif;
+    font-weight: 500;
+    font-style: italic;
+}
+
+.maq-fotos{
+    display: flex;
+    gap: 2rem;
+    justify-content: center;
+}
+
+.maq-fotos img{
+    width: auto;
+    height: 230px;
+    object-fit: cover;
+}
+
+.maq{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+/*MÚSICA*/
+.music{
+    grid-column: span 12;
+    background: #e953af;
+    padding: 4rem 2rem;
+}
+
+.music h1{
+    font-size: var(--step-3);
+    margin-bottom: 2rem;
+    font-family: "DM Sans", sans-serif;
+    font-weight: 700;
+}
+
+.music h2{
+    font-family: "Josefin Sans", sans-serif;
+    font-weight: 500;
+    font-style: italic;
+    text-align: center;
+}
+
+.cov-album{
+    display: flex;
+    gap: 2rem;
+    justify-content: center;
+}
+
+.cov-album img{
+    width: auto;
+    height: 230px;
+    object-fit: cover;
+}
+
+.cover{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+/*LIBROS*/
+.libros{
+    grid-column: span 12;
+    padding: 4rem 2rem;
+}
+
+.libros h1{
+    font-size: var(--step-3);
+    margin-bottom: 2rem;
+    font-family: "DM Sans", sans-serif;
+    font-weight: 700;
+}
+
+.libros h2{
+    font-family: "Josefin Sans", sans-serif;
+    font-weight: 500;
+    font-style: italic;
+    text-align: center;
+}
+
+.cov-lib{
+    display: flex;
+    gap: 2rem;
+    justify-content: center;
+}
+
+.cov-lib img{
+    width: auto;
+    height: 350px;
+    object-fit: cover;
+}
+
+.portadas{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.5rem;
+    margin-bottom: 3rem;
+}
+
+/*BOTÓN*/
+.boton-home a{
+    color: #fff8f2;
+    text-decoration: none;
+    text-shadow: 4px 6px 15px #940943dc;
+}
+
+.boton-home a:link{
+    color: #fff8f2;
+    text-shadow: 4px 6px 15px #940943dc;
+}
+
+.boton-home a:visited{
+    color: #fff8f2;
+    text-shadow: 4px 6px 15px #940943dc;
+}
+
+.boton-home{
+    position: fixed;
+    right: 3rem;
+    bottom: 3rem;
+    background: #e953b094;
+    width: 280px;
+    border: 2px solid #d41c69;
+    border-radius: 5px;
+    box-shadow: 4px 6px 15px #940943dc;
+}
+
+.boton-home h3{
+    font-family: "DM Sans", sans-serif;
+    font-weight: 700;
+    font-size: var(--step-3);
+    text-align: center;
+}
+
+/*MEDIA QUERIES PARA ADAPTABILIDAD A MÓVIL*/
+
+/*layout*/
+
+@media (max-width: 768px) {
+  .layout {
+    grid-template-columns: 1fr; 
+  }
+
+  header {
+    grid-column: span 1;
+  }
+}
+
+/*imágenes*/
+@media (max-width: 768px) {
+  .pelis-posters, .maq-fotos, .cov-album, .cov-lib {
+    display: grid;
+    grid-template-columns: repeat (2,fr);
+    gap: 1rem;
+  }
+
+  .pelis-posters, .maq-fotos, .cov-album, .cov-lib img {
+    width: 100%;
+    height: auto;
+  }
+}
+
+/*texto*/
+@media (max-width: 768px) {
+  header h1 {
+    font-size: var(--step-4);
+  }
+
+  .pelis, .makeup, .music, .libros h1 {
+    font-size: var(--step-3);
+  }
+
+  .pelis, .makeup, .music, .libros h2 {
+    font-size: var(--step-2);
+    text-align: center;
+  }
+}

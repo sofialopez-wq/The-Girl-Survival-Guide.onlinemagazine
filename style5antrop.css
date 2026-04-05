@@ -1,0 +1,128 @@
+/*Variables*/
+:root{
+    --baseline: 0.5rem; /*8px*/
+    --padding-general: 2rem; /*32px*/
+    --gap-general: 1rem; /*16px*/
+
+    /*Base*/
+    --step--1: 0.875rem;  /* 14px */
+    --step-0: 1rem;       /* 16px (base) */
+
+    /*Texto*/
+    --step-1: 1.25rem;    /* 20px */
+    --step-2: 1.563rem;   /* 25px */
+
+    /*Títulos*/
+    --step-3: 1.953rem;   /* 31px */
+    --step-4: 2.441rem;   /* 39px */
+    --step-5: 3.052rem;   /* 49px */
+}
+
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background: #fff8f2;
+}
+
+/*GRID*/
+.layout{
+    display: grid;
+    grid-template-columns: repeat(12, 1fr); /*Repite 12 veces esto con respecto a cada fracción*/
+    grid-auto-rows: var(--baseline); /*define las filas del grid*/
+    gap: var(--gap-general);
+    padding: var(--padding-general);
+    min-height: 100vh;
+}
+
+/*HEADER*/
+header{
+    grid-column: span 12;
+    padding: 4rem 2rem;
+}
+
+header h1{
+    font-family: "Luxurious Script", cursive;
+    font-size: var(--step-5);
+    color: #e6468a;
+}
+
+header p{
+    font-family: "Josefin Sans", sans-serif;
+    font-weight: 300;
+    font-size: var(--step-2);
+}
+
+/*Intro*/
+.me-dijo{
+    grid-column: span 12;
+    background: #e953af;
+    padding: 4rem 2rem;
+}
+
+.me-dijo h1{
+    font-size: var(--step-4);
+    margin-bottom: 1rem;
+    font-family: "DM Sans", sans-serif;
+    font-weight: 500;
+}
+
+/*FRASES*/
+
+.frases-antrop{
+    grid-column: span 12;
+    padding: 6rem 2rem;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.frases-antrop p{
+    font-family: "Josefin Sans", sans-serif;
+    font-weight: 300;
+    font-size: var(--step-2);
+    max-width: 600px;
+    margin-bottom: 5rem;
+}
+
+/*BOTÓN HOME*/
+.boton-home a{
+    color: #fff8f2;
+    text-decoration: none;
+    text-shadow: 4px 6px 15px #940943dc;
+}
+
+.boton-home a:link{
+    color: #fff8f2;
+    text-shadow: 4px 6px 15px #940943dc;
+}
+
+.boton-home a:visited{
+    color: #fff8f2;
+    text-shadow: 4px 6px 15px #940943dc;
+}
+
+.boton-home{
+    position: fixed;
+    right: 3rem;
+    bottom: 3rem;
+    background: #e953b094;
+    width: 280px;
+    border: 2px solid #d41c69;
+    border-radius: 5px;
+    box-shadow: 4px 6px 15px #940943dc;
+}
+
+.boton-home h3{
+    font-family: "DM Sans", sans-serif;
+    font-weight: 700;
+    font-size: var(--step-3);
+    text-align: center;
+}
